@@ -1,0 +1,122 @@
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #646cff;
+  padding-bottom: 2rem;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, #646cff 0%, #0ea5e9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.header p {
+  margin: 0.5rem 0 0;
+  font-size: 1.1rem;
+  opacity: 0.8;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.section {
+  padding: 1.5rem;
+  border: 1px solid #646cff;
+  border-radius: 8px;
+  background-color: rgba(100, 108, 255, 0.05);
+}
+
+.section h2 {
+  margin-top: 0;
+  color: #646cff;
+}
+
+.status {
+  background-color: rgba(100, 108, 255, 0.1);
+  padding: 1rem;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.status p {
+  margin: 0.5rem 0;
+}
+
+.section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.section li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(100, 108, 255, 0.2);
+}
+
+.section li:last-child {
+  border-bottom: none;
+}
+
+.section code {
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-family: monospace;
+  color: #0ea5e9;
+}
+
+.error {
+  color: #ff6b6b;
+  padding: 0.5rem;
+  background-color: rgba(255, 107, 107, 0.1);
+  border-radius: 4px;
+  border-left: 3px solid #ff6b6b;
+}
+
+@media (prefers-color-scheme: light) {
+  .header {
+    border-bottom-color: #0ea5e9;
+  }
+
+  .header h1 {
+    -webkit-text-fill-color: unset;
+    background: linear-gradient(135deg, #0066ff 0%, #00a8e8 100%);
+    -webkit-background-clip: unset;
+    background-clip: unset;
+  }
+
+  .section {
+    border-color: #0ea5e9;
+    background-color: rgba(14, 165, 233, 0.05);
+  }
+
+  .section h2 {
+    color: #0066ff;
+  }
+
+  .section code {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #0066ff;
+  }
+
+  .status {
+    background-color: rgba(14, 165, 233, 0.1);
+  }
+
+  .error {
+    background-color: rgba(255, 107, 107, 0.05);
+  }
+}
